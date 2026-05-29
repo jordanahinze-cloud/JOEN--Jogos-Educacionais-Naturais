@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JOEN | Jogos Educacionais </title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="scrollable">
+
+    <!-- Cabeçalho Principal (JOEN) -->
+    <header class="main-header">
+        <a href="#" class="brand">
+            <div class="logo">
+                <img src="Logo JOEN.png" alt="Logo JOEN" onerror="this.src='[https://api.dicebear.com/7.x/identicon/svg?seed=JOEN](https://api.dicebear.com/7.x/identicon/svg?seed=JOEN)'">
+            </div>
+            <span class="brand-title">Jogos Educacionais Naturais</span>
+        </a>
+
+        <nav class="main-nav">
+            <ul class="nav__list">
+                <li><a href="#" class="nav__link">Sobre</a></li>
+                <li><a href="#" class="nav__link">Perfil</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Estrutura Principal de Layout -->
+    <div class="content-wrapper">
+        
+        <!-- Conteúdo à Esquerda: Texto Inicial e Grelha de Jogos -->
+        <main class="left-content scrollable">
+            <h3 class="meta-tema">Explore os jogos</h3>
+            <h4 class="chamada-acao">Escolha um desafio abaixo e comece sua jornada:</h4>
+            <!-- Grelha dos 4 Jogos do teu Projeto -->
+            <div class="games-grid" id="games-grid">
+                <!-- Os cartões de jogo serão inseridos aqui pelo main.js -->
+            </div>
+        </main>
+
+        <!-- Barra Lateral Direita (Amigos, Recordes e Tarefas) -->
+        <aside class="sidebar-right">
+            
+            <!-- Tarefas do Dia -->
+            <section class="sidebar-section">
+                <h3 class="sidebar-title">Tarefas do Dia</h3>
+                <div class="sidebar-list">
+                    <div class="task-item completed">
+                        <input type="checkbox" checked class="task-checkbox" id="task-reflorestar">
+                        <label for="task-reflorestar" class="task-text">Concluir nível no Trator Reflorestador</label>
+                    </div>
+                    <div class="task-item">
+                        <input type="checkbox" class="task-checkbox" id="task-coleta">
+                        <label for="task-coleta" class="task-text">Separar 10 resíduos na Coleta Seletiva</label>
+                    </div>
+                    <div class="task-item">
+                        <input type="checkbox" class="task-checkbox" id="task-hectare">
+                        <label for="task-hectare" class="task-text">Bater recorde no Mestre do Hectare</label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Os Meus Recordes -->
+            <section class="sidebar-section">
+                <h3 class="sidebar-title">Meus Recordes</h3>
+                <div class="sidebar-list">
+                    <div class="record-item">
+                        <span class="record-game">Trator Reflorestador</span>
+                        <span class="record-score">4.850 pts</span>
+                    </div>
+                    <div class="record-item">
+                        <span class="record-game">Coleta Seletiva Molecular</span>
+                        <span class="record-score">10.120 pts</span>
+                    </div>
+                    <div class="record-item">
+                        <span class="record-game">Mestre do Hectare</span>
+                        <span class="record-score">8.300 pts</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Amigos Online -->
+            <section class="friends-list scrollable">
+                <h3 class="sidebar-title">Amigos Online</h3>
+                
+                <div class="friend-item">
+                    <div class="friend-avatar-container">
+                        <img class="friend-avatar" src="[https://api.dicebear.com/7.x/avataaars/svg?seed=Arthur](https://api.dicebear.com/7.x/avataaars/svg?seed=Arthur)" alt="Avatar">
+                        <span class="status-badge online"></span>
+                    </div>
+                    <div>
+                        <p class="friend-name">Erick Campos</p>
+                        <p class="friend-status">Jogando Mestre do Hectare </p>
+                    </div>
+                </div>
+
+                <div class="friend-item">
+                    <div class="friend-avatar-container">
+                        <img class="friend-avatar" src="[https://api.dicebear.com/7.x/avataaars/svg?seed=Beatriz](https://api.dicebear.com/7.x/avataaars/svg?seed=Beatriz)" alt="Avatar">
+                        <span class="status-badge online"></span>
+                    </div>
+                    <div>
+                        <p class="friend-name">Ester Química</p>
+                        <p class="friend-status">Online</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Rodapé de Amigos -->
+            <footer class="sidebar-footer">
+                <button class="sidebar-button">Ver Todos os Amigos</button>
+            </footer>
+        </aside>
+
+    </div>
+
+    <footer class="main-footer">
+        Copyright 2026. Todos os direitos reservados. JOEN.
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
